@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right,#4facfe,#00f2fe);
+}
+
+
+.gridrow{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr);
+    align-items: center;
+    justify-items: center;
+}
+
+.container{
+    background-color: white;
+    padding:20px;
+    margin:20px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    height: 400px;
+    width:260px;
+    box-shadow: 0px 4px 15px rgba(0,0,00.1);
+}
+.container input{
+    padding: 10px;
+    width: 200px;
+    margin: 10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+
+}
+
+button{
+    padding:10px 20px;
+    background:#4facfe;
+    color:white;
+    border-radius:6px;
+    cursor: pointer;
+}
+button:hover{
+background:#007bff;
+
+}
+
+@media (max-width:1024px){
+    .gridrow{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width:600px){
+    .gridrow{
+        grid-template-columns: repeat(1,1fr);
+    }
+}

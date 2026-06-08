@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI js programs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gridrow">
+    <div class="container">
+        <h2>Celsius to Fahrenheit converter</h2>
+        <input type="number" id="celsius" placeholder="enter celsius">
+        <button onclick="convertTemp()">Convert</button>
+        <h3 id="result"></h3>
+    </div>
+
+    <div class="container">
+        <h2>Kilometers to Miles Converter</h2>
+        <input type="number" id="Kilometers" placeholder="enter Kilometers">
+        <button onclick="convertDis()">Convert</button>
+        <h3 id="result2"></h3>
+    </div>
+
+    <div class="container">
+        <h2>Simple Interest Calculator </h2>
+        <input type="number" id="principal" placeholder="enter Principal in rupees">
+        <input type="number" id="rate" placeholder="enter rate (%)">
+        <input type="number" id="time" placeholder="enter time (years)">
+        <button onclick="calculateSI()">Calculate</button>
+        <h3 id="result3"></h3>
+    </div>
+
+    <div class="container">
+        <h2 style="margin:0;">Compound Interest Calculator  </h2>
+        <input type="number" id="principal2" placeholder="enter Principal in rupees" style="margin:0 10px;">
+        <input type="number" id="rate2" placeholder="enter rate (%)" >
+        <input type="number" id="time2" placeholder="enter time (years)" style="margin:0 10px;">
+        <input type="number" id="n" placeholder="compounded per year">
+        <button onclick="calculateCI()">Calculate</button>
+        <h3 id="result4" style="margin:0;"></h3>
+    </div>
+
+    <!-- A5 -->
+
+    <div class="container">
+        <h2>Age Calculator </h2>
+        <input type="date" id="dob" placeholder="enter dob">
+        <button onclick="calculateAge()">Calculate Age</button>
+        <h3 id="result5"></h3>
+    </div>
+<!-- A6 -->
+    <div class="container">
+        <h2>BMI Calculator</h2>
+        <input type="number" id="weight" placeholder="enter weight (kg)">
+        <input type="number" id="height" placeholder="enter height (cm)">
+        <button onclick="calculateBMI()">Calculate</button>
+        <h3 id="result6"></h3>
+    </div>
+<!-- A7 -->
+    <div class="container">
+        <h2>Area of circle</h2>
+        <input type="number" id="circle" placeholder="enter radius of circle">
+        <button onclick="CalculateAC()">Calculate</button>
+        <h3 id="result7"></h3>
+    </div>
+<!-- A8 -->
+    <div class="container">
+        <h2>Area of rectangle</h2>
+        <input type="number" id="length" placeholder="enter length (meter)">
+        <input type="number" id="width" placeholder="enter width (meter)">
+        <button onclick="CalculateAR()">Calculate</button>
+        <h3 id="result8"></h3>
+    </div>
+<!-- A9 -->
+    <div class="container">
+        <h2>Percentage Calculater</h2>
+        <input type="number" id="obtainedm" placeholder=" Obtained marks">
+        <input type="number" id="totalm" placeholder="Total marks">
+        <button onclick="CalculatePer()">Calculate</button>
+        <h3 id="result9"></h3>
+    </div>
+<!-- A10 -->
+    <div class="container">
+        <h2>Grade Calculator</h2>
+        <input type="number" id="obtainedmarks" placeholder=" Obtained marks">
+        <input type="number" id="totalmarks" placeholder="Total marks">
+        <button onclick="calculategrade()">Calculate</button>
+        <h3 id="result10"></h3>
+    </div>
+
+    <!-- A11 -->
+    <div class="container">
+        <h2>Time Converter</h2>
+        <input type="number" id="TiS" placeholder="Enter time (sec)">
+        <button onclick="calcuTime()">Calculate</button>
+        <h3 id="result11"></h3>
+    </div>
+
+    <!-- A12 -->
+    <div class="container">
+        <h2>Leap Year Checker </h2>
+        <input type="number" id="year" placeholder="enter a year">
+        <button onclick="checkLeap()">Calculate</button>
+        <h3 id="result12"></h3>
+    </div>
+
+    <!-- A13 -->
+    <div class="container">
+        <h2>Even or Odd Checker </h2>
+        <input type="number" id="EOCH" placeholder="Enter a number">
+        <button onclick="ckeckEO()">Calculate</button>
+        <h3 id="result13"></h3>
+    </div>
+
+    <!-- A14 -->
+    <div class="container">
+        <h2>Prime Number Checker </h2>
+        <input type="number" id="num14" placeholder="Enter a number">
+        <button onclick="CheckPrime()">Check</button>
+        <h3 id="result14"></h3>
+    </div>
+
+    <!-- A15 -->
+    <div class="container">
+        <h2>Factorial Finder  </h2>
+        <input type="number" id="num15" placeholder="Enter a number">
+        <button onclick="findFact()">Find</button>
+        <h3 id="result15"></h3>
+    </div>
+    <!-- A16 -->
+    <div class="container">
+        <h2> Table Generator</h2>
+        <input type="number" id="num16" placeholder="Enter a number">
+        <button onclick="generateT()">Generate</button>
+        <h3 id="result16"></h3>
+    </div>
+    <!-- A17 -->
+    <div class="container">
+        <h2>Square Root Finder  </h2>
+        <input type="number" id="num17" placeholder="Enter a number">
+        <button onclick="findsqrt()">Find</button>
+        <h3 id="result17"></h3>
+    </div>
+    <!-- A18 -->
+    <div class="container">
+        <h2>Unit Converter </h2>
+        <input type="number" id="value" placeholder="Enter length(inch)">
+        <select id="type" style="padding: 10px; margin-bottom: 10px;">
+            <option value="inToCm"  >Inch -> CM</option>
+            <option value="cmToIn">CM -> Inch</option>
+        </select>
+        <button onclick="convertUnit()">Convert</button>
+        <h3 id="result18"></h3>
+    </div>
+    <!-- A19 -->
+    <div class="container">
+        <h2>Currency Converter </h2>
+        <input type="number" id="INR" placeholder="Enter INR">
+        <select id="type2" style="padding: 10px; margin-bottom: 10px;">
+            <option value="INRToUSD">INR -> USD</option>
+            <option value="INRToEUR">INR -> EUR</option>
+        </select>
+        <button onclick="ConvertCurr()">Convert</button>
+        <h3 id="result19"></h3>
+    </div>
+    <!-- A20 -->
+    <div class="container">
+        <h2>swap Two Numbers </h2>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <button onclick="swapN()">Swap</button>
+        <h3 id="result20"></h3>
+    </div>
+ 
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
